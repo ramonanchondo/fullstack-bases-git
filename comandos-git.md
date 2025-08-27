@@ -1,8 +1,10 @@
 # inicializar el repositorio
 ### Presentarse ante git
-
+'''
 git config --global user.name "su nombre"
 git config --global user.email "email@correo.com"
+'''
+
 '''
 git init  inicializar un repositorio vacio
 
